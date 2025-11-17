@@ -1,15 +1,119 @@
-/*
- * This is a manifest file that'll be compiled into application.css, which will include all the files
- * listed below.
- *
- * Any CSS (and SCSS, if configured) file within this directory, lib/assets/stylesheets, or any plugin's
- * vendor/assets/stylesheets directory can be referenced here using a relative path.
- *
- * You're free to add application-wide styles to this file and they'll appear at the bottom of the
- * compiled file so the styles you add here take precedence over styles defined in any other CSS
- * files in this directory. Styles in this file should be added after the last require_* statement.
- * It is generally better to create a new file per style scope.
- *
- *= require_tree .
- *= require_self
- */
+/* General Styling & Layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* Center the main content */
+  padding-top: 50px;
+}
+
+/* Container for all page content (Ask and Answer pages) */
+.container {
+  width: 90%;
+  max-width: 800px;
+  background: white;
+  padding: 20px 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+/* Heading Style */
+h1 {
+  font-size: 2.5em;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+---
+
+/* --- ASK PAGE STYLES --- */
+
+/* Form Layout: Horizontal Flexbox */
+form {
+  display: flex; /* Makes elements align horizontally */
+  align-items: center;
+  width: 100%;
+}
+
+/* Label/Prompt Style */
+.coach-prompt {
+  font-size: 1.1em;
+  color: #555;
+  margin-right: 15px; /* Space between prompt and input */
+  margin-bottom: 0; /* Remove default paragraph bottom margin */
+  white-space: nowrap; /* Prevent prompt text from wrapping */
+}
+
+/* Input Field Style */
+input[type="text"] {
+  flex-grow: 1; /* Input field takes up most of the space */
+  padding: 10px;
+  margin: 0; /* Remove all margins */
+  border: 1px solid #ccc;
+  border-right: none; /* Blends into the button */
+  border-radius: 4px 0 0 4px; /* Rounded only on the left */
+  font-size: 1em;
+  height: 40px;
+}
+
+/* Submit Button Style */
+input[type="submit"] {
+  background-color: #4A90E2;
+  color: white;
+  margin: 0; /* Remove all margins */
+  padding: 10px 20px;
+  border: 1px solid #4A90E2;
+  border-radius: 0 4px 4px 0; /* Rounded only on the right */
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  height: 40px; /* Match input height */
+}
+
+---
+
+/* --- ANSWER PAGE STYLES --- */
+
+/* Style for the blocks holding the user's question and the coach's answer */
+.user-query, .coach-response {
+  margin-bottom: 20px;
+}
+
+/* Styling for the Coach's Answer Block (the yellow highlighted box) */
+.coach-response {
+  background-color: #FFFACD; /* Light yellow color */
+  border-left: 5px solid #EEDD82; /* Left border */
+  padding: 15px; /* Padding inside the highlighted box */
+  border-radius: 4px;
+}
+
+/* Style for the Quote/Dialogue Text */
+.user-query p, .coach-response p {
+  font-style: italic; /* Match the font style from the screenshot */
+  margin: 0 0 5px 0; /* Remove default paragraph margins, add small bottom margin */
+  padding-left: 0;
+}
+
+/* Style for the Author/Signature (— You / — Your coach) */
+.author {
+  font-size: 0.9em;
+  color: #777;
+  font-style: italic;
+  text-align: left;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Style for the link at the bottom */
+a {
+  color: #4A90E2;
+  text-decoration: none;
+  display: block;
+  margin-top: 30px;
+}
+
+a:hover {
+  text-decoration: underline;
+}

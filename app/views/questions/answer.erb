@@ -1,0 +1,17 @@
+<div class="container">
+  <h1>Stupid Coaching</h1>
+
+  <div class="user-query">
+    <p><%= @question %></p>
+    <span class="author">— You</span>
+  </div>
+
+  <div class="coach-response">
+    <p><%= @answer %></p>
+    <span class="author">— Your coach</span>
+  </div>
+
+  <hr>
+
+  <%= link_to "Ask a new question", "/ask" %>
+</div>
